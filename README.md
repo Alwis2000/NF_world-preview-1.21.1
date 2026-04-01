@@ -1,5 +1,5 @@
-# World Preview
-
+# World Preview NeoForged
+This is a port of [World Preview] by caeruleusTait (https://modrinth.com/mod/world-preview/)
 *World Preview* is a mod for visualizing Minecraft world seeds before they are generated.
 
 Find us on [modrinth](https://modrinth.com/mod/world-preview/) and [CurseForge](https://www.curseforge.com/minecraft/mc-mods/world-preview)!
@@ -7,11 +7,8 @@ Find us on [modrinth](https://modrinth.com/mod/world-preview/) and [CurseForge](
 ## Installation
 
 Just download the latest *World Preview* JAR file for your ***exact*** Minecraft version.
-Additionally, ***always*** ensure that you are using the correct version for your modloader (Fabric/Forge).
 Then save the downloaded jar to the `mods` folder of your Minecraft instance.
 
-Finally, if you are on Fabric you also need to download the
-[Fabric API](https://modrinth.com/mod/fabric-api).
 
 ## Usage
 
