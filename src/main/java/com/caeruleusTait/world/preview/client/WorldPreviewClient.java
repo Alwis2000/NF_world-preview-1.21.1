@@ -50,6 +50,9 @@ public class WorldPreviewClient {
         RenderSystem.setShaderTexture(0, texture.getId());
         RenderSystem.setShaderColor(1.0F, 1.0F, 1.0F, 1.0F);
 
+        RenderSystem.disableDepthTest();
+        RenderSystem.depthMask(false);
+
         bufferBuilder.addVertex((float) xMin, (float) yMax, 0.0F).setUv(0.0F, 1.0F);
         bufferBuilder.addVertex((float) xMax, (float) yMax, 0.0F).setUv(1.0F, 1.0F);
         bufferBuilder.addVertex((float) xMax, (float) yMin, 0.0F).setUv(1.0F, 0.0F);
@@ -57,6 +60,9 @@ public class WorldPreviewClient {
         try(MeshData data = bufferBuilder.buildOrThrow()) {
             BufferUploader.drawWithShader(data);
         }
+
+        RenderSystem.depthMask(true);
+        RenderSystem.enableDepthTest();
     }
 
     public static String toTitleCase(String input) {
